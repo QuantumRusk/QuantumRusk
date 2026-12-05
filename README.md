@@ -1,33 +1,33 @@
 <!-- Parts of this file are generated. Edit profile.config.json and leave the START/END blocks alone. -->
 <!-- HERO:START -->
-<img src="assets/hero.svg?v=202612051608" width="100%" alt="Anumeh Patil: Machine Learning student, Teaching small models to see, Currently ML-Maxxing....">
+<img src="assets/hero.svg?v=202612051613" width="100%" alt="Anumeh Patil: Machine Learning student, Teaching small models to see, Currently ML-Maxxing....">
 <!-- HERO:END -->
 
 ## model card
 
-<img src="assets/model-card.svg?v=202612051608" width="100%" alt="Model card written as a Python dictionary: name, languages, education, repository count, stars, followers, location and status, next to a bar chart of top languages">
+<img src="assets/model-card.svg?v=202612051613" width="100%" alt="Model card written as a Python dictionary: name, languages, education, repository count, stars, followers, location and status, next to a bar chart of top languages">
 
 ## toolkit
 
-<img src="assets/skills.svg?v=202612051608" width="100%" alt="Attention-style heat-map of my tools. A highlight steps down the rows, naming each tool and my comfort level with it">
+<img src="assets/skills.svg?v=202612051613" width="100%" alt="Attention-style heat-map of my tools. A highlight steps down the rows, naming each tool and my comfort level with it">
 
 ## training runs
 
 <!-- PROJECTS:START -->
-<div><a href="https://github.com/QuantumRusk/Pneumonia-detector"><img src="assets/project-1-pneumonia-detector.svg?v=202612051608" width="100%" alt="Pneumonia - detector: It is AI-based Pneumonia detector. Model has been trained on available kaggle chest-xray data set."></a></div>
+<div><a href="https://github.com/QuantumRusk/Pneumonia-detector"><img src="assets/project-1-pneumonia-detector.svg?v=202612051613" width="100%" alt="Pneumonia - detector: It is AI-based Pneumonia detector. Model has been trained on available kaggle chest-xray data set."></a></div>
 <!-- PROJECTS:END -->
 
 ## currently training
 
-<img src="assets/training.svg?v=202612051608" width="100%" alt="Progress bars for what I am learning right now, beside a scrolling list of my latest commits">
+<img src="assets/training.svg?v=202612051613" width="100%" alt="Progress bars for what I am learning right now, beside a scrolling list of my latest commits">
 
 ## loss landscape
 
-<img src="assets/landscape.svg?v=202612051608" width="100%" alt="My last year of GitHub contributions drawn as a landscape where busier weeks are deeper valleys, with a ball rolling across it">
+<img src="assets/landscape.svg?v=202612051613" width="100%" alt="My last year of GitHub contributions drawn as a landscape where busier weeks are deeper valleys, with a ball rolling across it">
 
 ## contact
 
-<img src="assets/connect.svg?v=202612051608" width="100%" alt="Terminal output listing my contact links">
+<img src="assets/connect.svg?v=202612051613" width="100%" alt="Terminal output listing my contact links">
 
 <!-- LINKS:START -->
 <p align="center">
