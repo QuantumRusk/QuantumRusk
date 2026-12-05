@@ -24,39 +24,13 @@
 
   "projects": [
     {
-      "name": "tiny-gpt",
-      "description": "A character-level transformer written from scratch to understand attention.",
+      "name": "Pneumonia - detector",
+      "description": "It is AI-based Pneumonia detector. Model has been trained on available kaggle chest-xray data set.",
       "tags": ["PyTorch", "Transformer", "NLP"],
       "metric": "val_loss 1.42",
-      "repo": "tiny-gpt"
-    },
-    {
-      "name": "digit-vision",
-      "description": "Small CNN that reads handwritten digits, with augmentation experiments.",
-      "tags": ["CNN", "PyTorch", "MNIST"],
-      "metric": "val_acc 0.99",
-      "repo": "digit-vision"
-    },
-    {
-      "name": "rag-notes",
-      "description": "Question answering over lecture notes with retrieval and a small language model.",
-      "tags": ["RAG", "Embeddings", "FastAPI"],
-      "metric": "recall@5 0.86",
-      "repo": "rag-notes"
-    },
-    {
-      "name": "sentiment-lstm",
-      "description": "Movie review sentiment with an LSTM, compared against a bag-of-words baseline.",
-      "tags": ["LSTM", "NLP", "scikit-learn"],
-      "metric": "val_acc 0.88",
-      "repo": "sentiment-lstm"
-    },
-    {
-      "name": "route-optimizer",
-      "description": "Pathfinding on dynamic maps, testing a learned heuristic against plain A*.",
-      "tags": ["Python", "A*", "Simulation"],
-      "repo": "route-optimizer"
+      "repo": "Pneumonia-detector"
     }
+    
   ],
 
   "training": [
