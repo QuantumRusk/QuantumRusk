@@ -9,7 +9,8 @@ import { fileURLToPath } from 'node:url';
 import { loadLive, loadSample } from './lib/data.mjs';
 import { slug, esc } from './lib/util.mjs';
 import { heroSvg, modelCardSvg, skillsSvg } from './lib/cards1.mjs';
-import { projectSvg, trainingSvg, landscapeSvg, connectSvg } from './lib/cards2.mjs';
+import { trainingSvg, landscapeSvg, connectSvg } from './lib/cards2.mjs';
+import { projectSvg, enrichProjects } from './lib/project.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const ASSETS = join(ROOT, 'assets');
@@ -39,6 +40,7 @@ if (token) {
 }
 
 // ---------- cards ----------
+await enrichProjects(data, cfg, token);
 mkdirSync(ASSETS, { recursive: true });
 for (const f of readdirSync(ASSETS)) if (f.startsWith('project-')) rmSync(join(ASSETS, f));
 const put = (name, svg) => writeFileSync(join(ASSETS, name), svg);
