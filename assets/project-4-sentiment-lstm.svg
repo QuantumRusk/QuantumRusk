@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="124" viewBox="0 0 900 124" role="img" aria-labelledby="t d">
+<title id="t">Project: sentiment-lstm</title>
+<desc id="d">sentiment-lstm. Movie review sentiment with an LSTM, compared against a bag-of-words baseline. LSTM, NLP, scikit-learn. val_acc 0.88</desc>
+<defs><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#171D4A"/><stop offset="1" stop-color="#0F1330"/></linearGradient></defs>
+<style>
+.sans{font-family:-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}
+.mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+.ln{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;stroke-dashoffset:0;animation:draw 9s ease-in-out infinite}
+@keyframes draw{0%{stroke-dashoffset:100;opacity:1}28%{stroke-dashoffset:0}92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.dot{animation:dot 9s linear infinite}
+@keyframes dot{0%,26%{opacity:0}30%,92%{opacity:1}100%{opacity:0}}
+.ring{fill:none;stroke:#FFB454;stroke-width:1.5;transform-box:fill-box;transform-origin:center;animation:ring 2.2s ease-out infinite}
+@keyframes ring{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(3)}}</style>
+
+<rect x="70" y="2" width="826" height="120" rx="12" fill="url(#panel)" stroke="#2A3166"/>
+<rect x="72" y="14" width="3" height="96" rx="1.5" fill="#5CE1E6" fill-opacity=".55"/>
+<text class="sans" x="92" y="34" font-size="18" font-weight="700" fill="#E8EAF6">sentiment-lstm</text>
+<text class="sans" x="92" y="58" font-size="13" fill="#8F97C9">Movie review sentiment with an LSTM, compared against a</text><text class="sans" x="92" y="76" font-size="13" fill="#8F97C9">bag-of-words baseline.</text><rect x="92" y="90" width="44" height="20" rx="10" fill="#1A2160" stroke="#2A3166"/><text class="mono" x="114" y="104" text-anchor="middle" font-size="11" fill="#5CE1E6">LSTM</text><rect x="144" y="90" width="38" height="20" rx="10" fill="#1A2160" stroke="#2A3166"/><text class="mono" x="163" y="104" text-anchor="middle" font-size="11" fill="#5CE1E6">NLP</text><rect x="190" y="90" width="97" height="20" rx="10" fill="#1A2160" stroke="#2A3166"/><text class="mono" x="238.5" y="104" text-anchor="middle" font-size="11" fill="#5CE1E6">scikit-learn</text>
+<g stroke="#232A5C" stroke-width="1"><path d="M520,30 H872"/><path d="M520,57 H872"/><path d="M520,84 H872"/></g>
+<text class="mono" x="520" y="20" font-size="11" fill="#6B74A8">loss</text>
+<text class="mono" x="872" y="20" text-anchor="end" font-size="11" fill="#FFB454">val_acc 0.88</text>
+<path class="ln" pathLength="100" d="M520.0,32.2 C521.7,33.1 526.7,36.3 530.1,37.5 C533.4,38.8 536.8,38.6 540.1,39.6 C543.5,40.6 546.8,42.5 550.2,43.4 C553.5,44.3 556.9,44.2 560.2,44.9 C563.6,45.7 566.9,47.1 570.3,47.9 C573.6,48.8 577.0,49.3 580.3,50.1 C583.7,50.9 587.0,52.0 590.4,52.9 C593.8,53.8 597.1,54.8 600.5,55.4 C603.8,55.9 607.2,55.9 610.5,56.4 C613.9,56.9 617.2,57.4 620.6,58.2 C623.9,58.9 627.3,59.9 630.6,60.6 C634.0,61.3 637.3,61.9 640.7,62.2 C644.0,62.5 647.4,62.3 650.7,62.6 C654.1,62.8 657.4,63.5 660.8,63.7 C664.2,64.0 667.5,64.1 670.9,64.2 C674.2,64.4 677.6,64.1 680.9,64.6 C684.3,65.1 687.6,66.9 691.0,67.1 C694.3,67.3 697.7,65.8 701.0,65.8 C704.4,65.8 707.7,67.0 711.1,67.2 C714.4,67.5 717.8,66.8 721.1,67.2 C724.5,67.6 727.8,69.3 731.2,69.5 C734.6,69.7 737.9,68.5 741.3,68.5 C744.6,68.4 748.0,69.1 751.3,69.3 C754.7,69.5 758.0,69.9 761.4,69.9 C764.7,69.9 768.1,69.4 771.4,69.5 C774.8,69.7 778.1,70.7 781.5,70.8 C784.8,70.8 788.2,70.3 791.5,70.1 C794.9,69.9 798.2,69.2 801.6,69.4 C805.0,69.6 808.3,71.2 811.7,71.3 C815.0,71.5 818.4,70.5 821.7,70.5 C825.1,70.6 828.4,71.6 831.8,71.5 C835.1,71.4 838.5,70.1 841.8,69.9 C845.2,69.6 848.5,70.1 851.9,69.9 C855.2,69.6 858.6,68.0 861.9,68.5 C865.3,69.0 870.3,72.2 872.0,73.0" stroke="#5CE1E6" stroke-width="1.5" stroke-opacity=".7" style="animation-delay:-5.1s"/>
+<path class="ln" pathLength="100" d="M520.0,34.9 C521.7,35.7 526.7,38.4 530.1,39.7 C533.4,40.9 536.8,41.0 540.1,42.4 C543.5,43.7 546.8,46.4 550.2,47.8 C553.5,49.2 556.9,50.0 560.2,50.9 C563.6,51.8 566.9,52.4 570.3,53.1 C573.6,53.7 577.0,53.9 580.3,54.7 C583.7,55.5 587.0,56.8 590.4,57.8 C593.8,58.8 597.1,59.7 600.5,60.5 C603.8,61.3 607.2,62.1 610.5,62.6 C613.9,63.0 617.2,62.9 620.6,63.3 C623.9,63.8 627.3,64.6 630.6,65.1 C634.0,65.5 637.3,65.6 640.7,66.1 C644.0,66.5 647.4,67.3 650.7,67.7 C654.1,68.2 657.4,68.5 660.8,68.9 C664.2,69.2 667.5,69.6 670.9,69.7 C674.2,69.9 677.6,69.8 680.9,69.9 C684.3,70.0 687.6,70.2 691.0,70.5 C694.3,70.8 697.7,71.8 701.0,72.0 C704.4,72.1 707.7,71.5 711.1,71.6 C714.4,71.8 717.8,72.9 721.1,73.1 C724.5,73.3 727.8,72.9 731.2,72.8 C734.6,72.8 737.9,72.8 741.3,73.0 C744.6,73.2 748.0,73.8 751.3,74.0 C754.7,74.3 758.0,74.4 761.4,74.4 C764.7,74.5 768.1,74.2 771.4,74.3 C774.8,74.4 778.1,74.9 781.5,75.0 C784.8,75.2 788.2,75.3 791.5,75.3 C794.9,75.3 798.2,75.2 801.6,75.2 C805.0,75.2 808.3,75.4 811.7,75.5 C815.0,75.5 818.4,75.5 821.7,75.6 C825.1,75.6 828.4,75.8 831.8,75.9 C835.1,75.9 838.5,75.9 841.8,76.0 C845.2,76.0 848.5,76.1 851.9,76.1 C855.2,76.1 858.6,75.9 861.9,75.9 C865.3,75.9 870.3,76.1 872.0,76.2" stroke="#FFB454" stroke-width="2.2" style="animation-delay:-5.1s"/>
+<g class="dot" style="animation-delay:-5.1s"><circle cx="872.0" cy="76.2" r="3.5" fill="#FFB454"/><circle class="ring" cx="872.0" cy="76.2" r="3.5"/></g>
+<text class="mono" x="520" y="100" font-size="10" fill="#6B74A8">epoch 0</text>
+<text class="mono" x="872" y="100" text-anchor="end" font-size="10" fill="#6B74A8">epoch 36</text>
+
+</svg>

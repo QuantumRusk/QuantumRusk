@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="124" viewBox="0 0 900 124" role="img" aria-labelledby="t d">
+<title id="t">Project: route-optimizer</title>
+<desc id="d">route-optimizer. Pathfinding on dynamic maps, testing a learned heuristic against plain A*. Python, A*, Simulation</desc>
+<defs><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#171D4A"/><stop offset="1" stop-color="#0F1330"/></linearGradient></defs>
+<style>
+.sans{font-family:-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}
+.mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+.ln{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;stroke-dashoffset:0;animation:draw 9s ease-in-out infinite}
+@keyframes draw{0%{stroke-dashoffset:100;opacity:1}28%{stroke-dashoffset:0}92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.dot{animation:dot 9s linear infinite}
+@keyframes dot{0%,26%{opacity:0}30%,92%{opacity:1}100%{opacity:0}}
+.ring{fill:none;stroke:#FFB454;stroke-width:1.5;transform-box:fill-box;transform-origin:center;animation:ring 2.2s ease-out infinite}
+@keyframes ring{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(3)}}</style>
+
+<rect x="70" y="2" width="826" height="120" rx="12" fill="url(#panel)" stroke="#2A3166"/>
+<rect x="72" y="14" width="3" height="96" rx="1.5" fill="#5CE1E6" fill-opacity=".55"/>
+<text class="sans" x="92" y="34" font-size="18" font-weight="700" fill="#E8EAF6">route-optimizer</text>
+<text class="sans" x="92" y="58" font-size="13" fill="#8F97C9">Pathfinding on dynamic maps, testing a learned heuristic</text><text class="sans" x="92" y="76" font-size="13" fill="#8F97C9">against plain A*.</text><rect x="92" y="90" width="58" height="20" rx="10" fill="#1A2160" stroke="#2A3166"/><text class="mono" x="121" y="104" text-anchor="middle" font-size="11" fill="#5CE1E6">Python</text><rect x="158" y="90" width="31" height="20" rx="10" fill="#1A2160" stroke="#2A3166"/><text class="mono" x="173.5" y="104" text-anchor="middle" font-size="11" fill="#5CE1E6">A*</text><rect x="197" y="90" width="84" height="20" rx="10" fill="#1A2160" stroke="#2A3166"/><text class="mono" x="239" y="104" text-anchor="middle" font-size="11" fill="#5CE1E6">Simulation</text>
+<g stroke="#232A5C" stroke-width="1"><path d="M520,30 H872"/><path d="M520,57 H872"/><path d="M520,84 H872"/></g>
+<text class="mono" x="520" y="20" font-size="11" fill="#6B74A8">loss</text>
+
+<path class="ln" pathLength="100" d="M520.0,30.7 C521.7,31.6 526.7,34.5 530.1,35.6 C533.4,36.8 536.8,36.7 540.1,37.6 C543.5,38.5 546.8,39.5 550.2,40.9 C553.5,42.3 556.9,45.0 560.2,45.9 C563.6,46.7 566.9,45.6 570.3,46.2 C573.6,46.8 577.0,48.5 580.3,49.7 C583.7,50.8 587.0,52.5 590.4,53.2 C593.8,53.8 597.1,53.0 600.5,53.5 C603.8,53.9 607.2,55.4 610.5,56.0 C613.9,56.6 617.2,56.3 620.6,56.8 C623.9,57.3 627.3,58.4 630.6,59.0 C634.0,59.6 637.3,60.5 640.7,60.7 C644.0,60.9 647.4,60.2 650.7,60.3 C654.1,60.4 657.4,60.7 660.8,61.3 C664.2,62.0 667.5,64.0 670.9,64.3 C674.2,64.5 677.6,62.6 680.9,62.9 C684.3,63.1 687.6,65.2 691.0,65.8 C694.3,66.3 697.7,66.1 701.0,66.4 C704.4,66.7 707.7,67.4 711.1,67.5 C714.4,67.6 717.8,66.8 721.1,66.8 C724.5,66.8 727.8,67.0 731.2,67.4 C734.6,67.8 737.9,69.1 741.3,69.1 C744.6,69.0 748.0,67.3 751.3,67.2 C754.7,67.0 758.0,68.3 761.4,68.4 C764.7,68.5 768.1,67.4 771.4,67.6 C774.8,67.8 778.1,69.1 781.5,69.6 C784.8,70.1 788.2,70.4 791.5,70.7 C794.9,71.0 798.2,71.6 801.6,71.6 C805.0,71.5 808.3,70.9 811.7,70.5 C815.0,70.1 818.4,69.2 821.7,69.3 C825.1,69.3 828.4,70.9 831.8,71.0 C835.1,71.2 838.5,70.2 841.8,70.2 C845.2,70.2 848.5,70.6 851.9,70.8 C855.2,71.0 858.6,71.2 861.9,71.3 C865.3,71.5 870.3,71.6 872.0,71.7" stroke="#5CE1E6" stroke-width="1.5" stroke-opacity=".7" style="animation-delay:-6.8s"/>
+<path class="ln" pathLength="100" d="M520.0,35.0 C521.7,35.9 526.7,38.6 530.1,39.9 C533.4,41.2 536.8,42.1 540.1,43.0 C543.5,43.8 546.8,44.4 550.2,45.2 C553.5,45.9 556.9,46.7 560.2,47.5 C563.6,48.4 566.9,49.3 570.3,50.3 C573.6,51.2 577.0,52.5 580.3,53.4 C583.7,54.3 587.0,54.8 590.4,55.7 C593.8,56.5 597.1,57.9 600.5,58.6 C603.8,59.3 607.2,59.2 610.5,59.7 C613.9,60.2 617.2,61.0 620.6,61.6 C623.9,62.2 627.3,62.7 630.6,63.1 C634.0,63.6 637.3,63.8 640.7,64.3 C644.0,64.7 647.4,65.4 650.7,65.7 C654.1,66.1 657.4,66.2 660.8,66.6 C664.2,66.9 667.5,67.6 670.9,67.9 C674.2,68.2 677.6,67.9 680.9,68.3 C684.3,68.7 687.6,69.8 691.0,70.1 C694.3,70.4 697.7,70.2 701.0,70.3 C704.4,70.4 707.7,70.5 711.1,70.7 C714.4,70.9 717.8,71.1 721.1,71.3 C724.5,71.5 727.8,71.7 731.2,72.0 C734.6,72.3 737.9,72.7 741.3,73.0 C744.6,73.2 748.0,73.3 751.3,73.5 C754.7,73.6 758.0,73.9 761.4,74.0 C764.7,74.2 768.1,74.3 771.4,74.5 C774.8,74.6 778.1,74.6 781.5,74.8 C784.8,74.9 788.2,75.2 791.5,75.3 C794.9,75.5 798.2,75.5 801.6,75.5 C805.0,75.5 808.3,75.3 811.7,75.3 C815.0,75.4 818.4,75.9 821.7,76.0 C825.1,76.0 828.4,75.7 831.8,75.7 C835.1,75.7 838.5,75.7 841.8,75.9 C845.2,76.0 848.5,76.4 851.9,76.5 C855.2,76.6 858.6,76.5 861.9,76.6 C865.3,76.7 870.3,76.9 872.0,76.9" stroke="#FFB454" stroke-width="2.2" style="animation-delay:-6.8s"/>
+<g class="dot" style="animation-delay:-6.8s"><circle cx="872.0" cy="76.9" r="3.5" fill="#FFB454"/><circle class="ring" cx="872.0" cy="76.9" r="3.5"/></g>
+<text class="mono" x="520" y="100" font-size="10" fill="#6B74A8">epoch 0</text>
+<text class="mono" x="872" y="100" text-anchor="end" font-size="10" fill="#6B74A8">epoch 36</text>
+
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="124" viewBox="0 0 900 124" role="img" aria-labelledby="t d">
+<title id="t">Project: rag-notes</title>
+<desc id="d">rag-notes. Question answering over lecture notes with retrieval and a small language model. RAG, Embeddings, FastAPI. recall@5 0.86</desc>
+<defs><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#171D4A"/><stop offset="1" stop-color="#0F1330"/></linearGradient></defs>
+<style>
+.sans{font-family:-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}
+.mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+.ln{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;stroke-dashoffset:0;animation:draw 9s ease-in-out infinite}
+@keyframes draw{0%{stroke-dashoffset:100;opacity:1}28%{stroke-dashoffset:0}92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.dot{animation:dot 9s linear infinite}
+@keyframes dot{0%,26%{opacity:0}30%,92%{opacity:1}100%{opacity:0}}
+.ring{fill:none;stroke:#FFB454;stroke-width:1.5;transform-box:fill-box;transform-origin:center;animation:ring 2.2s ease-out infinite}
+@keyframes ring{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(3)}}</style>
+
+<rect x="70" y="2" width="826" height="120" rx="12" fill="url(#panel)" stroke="#2A3166"/>
+<rect x="72" y="14" width="3" height="96" rx="1.5" fill="#5CE1E6" fill-opacity=".55"/>
+<text class="sans" x="92" y="34" font-size="18" font-weight="700" fill="#E8EAF6">rag-notes</text>
+<text class="sans" x="92" y="58" font-size="13" fill="#8F97C9">Question answering over lecture notes with retrieval and</text><text class="sans" x="92" y="76" font-size="13" fill="#8F97C9">a small language model.</text><rect x="92" y="90" width="38" height="20" rx="10" fill="#1A2160" stroke="#2A3166"/><text class="mono" x="111" y="104" text-anchor="middle" font-size="11" fill="#5CE1E6">RAG</text><rect x="138" y="90" width="84" height="20" rx="10" fill="#1A2160" stroke="#2A3166"/><text class="mono" x="180" y="104" text-anchor="middle" font-size="11" fill="#5CE1E6">Embeddings</text><rect x="230" y="90" width="64" height="20" rx="10" fill="#1A2160" stroke="#2A3166"/><text class="mono" x="262" y="104" text-anchor="middle" font-size="11" fill="#5CE1E6">FastAPI</text>
+<g stroke="#232A5C" stroke-width="1"><path d="M520,30 H872"/><path d="M520,57 H872"/><path d="M520,84 H872"/></g>
+<text class="mono" x="520" y="20" font-size="11" fill="#6B74A8">loss</text>
+<text class="mono" x="872" y="20" text-anchor="end" font-size="11" fill="#FFB454">recall@5 0.86</text>
+<path class="ln" pathLength="100" d="M520.0,30.1 C521.7,30.7 526.7,32.3 530.1,33.9 C533.4,35.4 536.8,38.0 540.1,39.3 C543.5,40.6 546.8,41.2 550.2,41.7 C553.5,42.2 556.9,41.5 560.2,42.3 C563.6,43.0 566.9,44.8 570.3,46.0 C573.6,47.2 577.0,48.7 580.3,49.3 C583.7,49.9 587.0,49.3 590.4,49.8 C593.8,50.3 597.1,51.9 600.5,52.5 C603.8,53.2 607.2,53.3 610.5,53.7 C613.9,54.1 617.2,54.3 620.6,54.8 C623.9,55.3 627.3,56.4 630.6,56.9 C634.0,57.3 637.3,57.0 640.7,57.4 C644.0,57.7 647.4,58.7 650.7,59.2 C654.1,59.6 657.4,59.6 660.8,60.1 C664.2,60.6 667.5,61.8 670.9,62.3 C674.2,62.9 677.6,63.0 680.9,63.3 C684.3,63.7 687.6,64.1 691.0,64.1 C694.3,64.2 697.7,63.4 701.0,63.5 C704.4,63.5 707.7,64.3 711.1,64.6 C714.4,64.9 717.8,65.0 721.1,65.2 C724.5,65.3 727.8,65.5 731.2,65.6 C734.6,65.7 737.9,65.5 741.3,65.9 C744.6,66.3 748.0,67.8 751.3,68.0 C754.7,68.2 758.0,67.3 761.4,67.2 C764.7,67.1 768.1,67.5 771.4,67.5 C774.8,67.4 778.1,66.9 781.5,66.8 C784.8,66.7 788.2,66.7 791.5,66.9 C794.9,67.1 798.2,67.9 801.6,68.2 C805.0,68.5 808.3,68.5 811.7,68.7 C815.0,68.8 818.4,68.8 821.7,69.1 C825.1,69.4 828.4,70.7 831.8,70.5 C835.1,70.3 838.5,67.8 841.8,67.8 C845.2,67.9 848.5,70.5 851.9,70.8 C855.2,71.0 858.6,69.5 861.9,69.5 C865.3,69.4 870.3,70.3 872.0,70.4" stroke="#5CE1E6" stroke-width="1.5" stroke-opacity=".7" style="animation-delay:-3.4s"/>
+<path class="ln" pathLength="100" d="M520.0,36.2 C521.7,36.6 526.7,37.5 530.1,38.2 C533.4,39.0 536.8,39.5 540.1,40.7 C543.5,42.0 546.8,44.6 550.2,45.8 C553.5,46.9 556.9,47.1 560.2,47.7 C563.6,48.3 566.9,48.3 570.3,49.1 C573.6,50.0 577.0,51.7 580.3,52.8 C583.7,53.9 587.0,54.9 590.4,55.5 C593.8,56.1 597.1,55.9 600.5,56.4 C603.8,56.9 607.2,57.8 610.5,58.3 C613.9,58.8 617.2,58.9 620.6,59.3 C623.9,59.7 627.3,60.2 630.6,60.7 C634.0,61.2 637.3,61.8 640.7,62.4 C644.0,63.0 647.4,64.0 650.7,64.4 C654.1,64.9 657.4,64.7 660.8,65.0 C664.2,65.4 667.5,66.3 670.9,66.5 C674.2,66.7 677.6,66.3 680.9,66.4 C684.3,66.6 687.6,66.9 691.0,67.2 C694.3,67.5 697.7,68.0 701.0,68.4 C704.4,68.7 707.7,69.2 711.1,69.4 C714.4,69.7 717.8,69.7 721.1,69.8 C724.5,69.9 727.8,69.8 731.2,70.0 C734.6,70.3 737.9,71.0 741.3,71.3 C744.6,71.6 748.0,71.8 751.3,71.9 C754.7,72.0 758.0,71.8 761.4,71.8 C764.7,71.9 768.1,72.0 771.4,72.1 C774.8,72.3 778.1,72.4 781.5,72.6 C784.8,72.7 788.2,72.7 791.5,72.8 C794.9,73.0 798.2,73.4 801.6,73.5 C805.0,73.6 808.3,73.4 811.7,73.6 C815.0,73.7 818.4,74.3 821.7,74.4 C825.1,74.4 828.4,73.9 831.8,73.9 C835.1,73.9 838.5,74.2 841.8,74.3 C845.2,74.4 848.5,74.5 851.9,74.5 C855.2,74.6 858.6,74.8 861.9,74.8 C865.3,74.9 870.3,74.7 872.0,74.6" stroke="#FFB454" stroke-width="2.2" style="animation-delay:-3.4s"/>
+<g class="dot" style="animation-delay:-3.4s"><circle cx="872.0" cy="74.6" r="3.5" fill="#FFB454"/><circle class="ring" cx="872.0" cy="74.6" r="3.5"/></g>
+<text class="mono" x="520" y="100" font-size="10" fill="#6B74A8">epoch 0</text>
+<text class="mono" x="872" y="100" text-anchor="end" font-size="10" fill="#6B74A8">epoch 36</text>
+
+</svg>

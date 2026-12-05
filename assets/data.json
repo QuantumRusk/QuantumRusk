@@ -1,0 +1,92 @@
+{
+  "live": false,
+  "followers": 16,
+  "repositories": 11,
+  "stars": 2,
+  "languages": [
+    {
+      "name": "Python",
+      "pct": 54
+    },
+    {
+      "name": "TypeScript",
+      "pct": 24
+    },
+    {
+      "name": "Jupyter Notebook",
+      "pct": 11
+    },
+    {
+      "name": "C++",
+      "pct": 7
+    },
+    {
+      "name": "HTML",
+      "pct": 4
+    }
+  ],
+  "lastPush": "2026-12-05T11:16:20.722Z",
+  "contributionsLastYear": 428,
+  "recentCommits": [
+    {
+      "repo": "tiny-gpt",
+      "msg": "add layer norm before attention",
+      "date": "2026-12-05T11:16:20.722Z",
+      "ago": "3h"
+    },
+    {
+      "repo": "tiny-gpt",
+      "msg": "fix causal mask off-by-one",
+      "date": "2026-12-05T05:16:20.722Z",
+      "ago": "9h"
+    },
+    {
+      "repo": "digit-vision",
+      "msg": "log val accuracy each epoch",
+      "date": "2026-12-04T08:16:20.722Z",
+      "ago": "1d"
+    },
+    {
+      "repo": "rag-notes",
+      "msg": "chunk by heading, not by length",
+      "date": "2026-12-03T10:16:20.722Z",
+      "ago": "2d"
+    },
+    {
+      "repo": "rag-notes",
+      "msg": "cache embeddings on disk",
+      "date": "2026-12-02T09:16:20.722Z",
+      "ago": "3d"
+    },
+    {
+      "repo": "sentiment-lstm",
+      "msg": "swap GloVe for fastText vectors",
+      "date": "2026-11-30T14:16:20.722Z",
+      "ago": "5d"
+    },
+    {
+      "repo": "digit-vision",
+      "msg": "augment with random affine",
+      "date": "2026-11-28T02:16:20.722Z",
+      "ago": "8d"
+    },
+    {
+      "repo": "sentiment-lstm",
+      "msg": "early stopping on val loss",
+      "date": "2026-11-25T14:16:20.722Z",
+      "ago": "10d"
+    },
+    {
+      "repo": "tiny-gpt",
+      "msg": "seed everything for repeat runs",
+      "date": "2026-11-23T02:16:20.722Z",
+      "ago": "13d"
+    },
+    {
+      "repo": "route-optimizer",
+      "msg": "A* with learned heuristic",
+      "date": "2026-11-18T22:16:20.722Z",
+      "ago": "2w"
+    }
+  ]
+}
