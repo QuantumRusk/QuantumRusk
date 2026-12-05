@@ -1,63 +1,48 @@
-<div align="center">
+<!-- Parts of this file are generated. Edit profile.config.json and leave the START/END blocks alone. -->
+<!-- HERO:START -->
+<img src="assets/hero.svg?v=202612051416" width="100%" alt="Anumeh Patil: Machine Learning student, teaching small models to see, currently reading attention papers">
+<!-- HERO:END -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3770FF,100:0077B5&height=220&section=header&text=Hi%20There,%20I'm%20Anumeh%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Building%20things%20that%20think%20a%20little%20—%20ISE%20@%20NMIT%20Bangalore&descAlignY=55&descSize=18" width="100%"/>
+## model card
 
-I am a college student pursuing Information Science and Engineering (ISE) at NMIT Bangalore. Currently sharpening my software development skills and prepping for future engineering goals.
+<img src="assets/model-card.svg?v=202612051416" width="100%" alt="Model card written as a Python dictionary: name, languages, education, repository count, stars, followers, location and status, next to a bar chart of top languages">
 
-# >> Projects I'm Building
+## toolkit
 
-<details>
-  <summary><b>🫁 AI Pneumonia - detector</b></summary>
-  <br/>
+<img src="assets/skills.svg?v=202612051416" width="100%" alt="Attention-style heat-map of my tools. A highlight steps down the rows, naming each tool and my comfort level with it">
 
-  > It is AI-based Pneumonia detector. Model has been trained on available kaggle chest-xray data set.
+## training runs
 
-   `FastAPI` `PyTorch` `Grad-Cam` `Next.js`
-</details>
+<!-- PROJECTS:START -->
+<div><a href="https://github.com/QuantumRusk/tiny-gpt"><img src="assets/project-1-tiny-gpt.svg?v=202612051416" width="100%" alt="tiny-gpt: A character-level transformer written from scratch to understand attention."></a></div>
+<div><a href="https://github.com/QuantumRusk/digit-vision"><img src="assets/project-2-digit-vision.svg?v=202612051416" width="100%" alt="digit-vision: Small CNN that reads handwritten digits, with augmentation experiments."></a></div>
+<div><a href="https://github.com/QuantumRusk/rag-notes"><img src="assets/project-3-rag-notes.svg?v=202612051416" width="100%" alt="rag-notes: Question answering over lecture notes with retrieval and a small language model."></a></div>
+<div><a href="https://github.com/QuantumRusk/sentiment-lstm"><img src="assets/project-4-sentiment-lstm.svg?v=202612051416" width="100%" alt="sentiment-lstm: Movie review sentiment with an LSTM, compared against a bag-of-words baseline."></a></div>
+<div><a href="https://github.com/QuantumRusk/route-optimizer"><img src="assets/project-5-route-optimizer.svg?v=202612051416" width="100%" alt="route-optimizer: Pathfinding on dynamic maps, testing a learned heuristic against plain A*."></a></div>
+<!-- PROJECTS:END -->
 
-<details>
-<summary><b>✍️ VibeWrite — AI Content Studio</b></summary>
-<br/>
+## currently training
 
-> An AI-powered premium content studio built for rapid tone modulation using the Google Gemini API.
+<img src="assets/training.svg?v=202612051416" width="100%" alt="Progress bars for what I am learning right now, beside a scrolling list of my latest commits">
 
-`Next.js` `Gemini API` `Tailwind`
+## loss landscape
 
-</details>
+<img src="assets/landscape.svg?v=202612051416" width="100%" alt="My last year of GitHub contributions drawn as a landscape where busier weeks are deeper valleys, with a ball rolling across it">
 
-<br/>
+## contact
 
+<img src="assets/connect.svg?v=202612051416" width="100%" alt="Terminal output listing my contact links">
 
+<!-- LINKS:START -->
+<p align="center">
+  <a href="https://github.com/QuantumRusk">github</a>
+  &nbsp;|&nbsp;
+  <a href="https://www.linkedin.com/in/your-handle">linkedin</a>
+  &nbsp;|&nbsp;
+  <a href="https://your-portfolio.dev">website</a>
+  &nbsp;|&nbsp;
+  <a href="mailto:you@example.com">mail</a>
+</p>
+<!-- LINKS:END -->
 
-# >> Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=plastic&logo=fastapi) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=QuantumRusk&theme=gotham&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=QuantumRusk&theme=gotham&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=QuantumRusk&theme=gotham&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=QuantumRusk&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-![Profile Views](https://komarev.com/ghpvc/?username=QuantumRusk&color=3770FF&style=for-the-badge&label=PROFILE+VIEWS)
-
-# >> Connect with Me
-
-<a href="https://www.linkedin.com/in/anumeh-patil-867b39280/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-<a href="https://devfolio.co/@AN8" target="_blank">
-  <img src="https://img.shields.io/badge/Devfolio-%233770FF.svg?style=for-the-badge&logo=devfolio&logoColor=white" alt="Devfolio" />
-</a>
-
-<a href="https://quantumrusk.github.io/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-%233770C3.svg?style=for-the-badge&logo=portfolio&logoColor=white" alt="Devfolio" />
-</a>
-
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B5,100:3770FF&height=120&section=footer" width="100%"/>
+<sub>The cards above are SVG files drawn by <code>scripts/generate.mjs</code> and refreshed by a GitHub Action every six hours from this profile’s public GitHub data.</sub>

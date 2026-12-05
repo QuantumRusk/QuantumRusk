@@ -1,0 +1,74 @@
+{
+  "_note": "PLACEHOLDER content. Everything here is sample text: replace it with your own. Numbers like repos, stars, languages, commits and contributions come from GitHub automatically.",
+  "github": "QuantumRusk",
+  "name": "Alex Rivera",
+  "taglines": [
+    "machine learning student",
+    "teaching small models to see",
+    "currently reading attention papers"
+  ],
+  "education": "B.E. Information Science",
+  "location": "Earth",
+  "status": "fine-tuning",
+
+  "skills": [
+    { "name": "Python",       "group": "data", "level": 5 },
+    { "name": "NumPy",        "group": "data", "level": 4 },
+    { "name": "Pandas",       "group": "data", "level": 4 },
+    { "name": "PyTorch",      "group": "ml",   "level": 4 },
+    { "name": "scikit-learn", "group": "ml",   "level": 4 },
+    { "name": "FastAPI",      "group": "ship", "level": 3 },
+    { "name": "Docker",       "group": "ship", "level": 2 },
+    { "name": "Git",          "group": "ship", "level": 4 }
+  ],
+
+  "projects": [
+    {
+      "name": "tiny-gpt",
+      "description": "A character-level transformer written from scratch to understand attention.",
+      "tags": ["PyTorch", "Transformer", "NLP"],
+      "metric": "val_loss 1.42",
+      "repo": "tiny-gpt"
+    },
+    {
+      "name": "digit-vision",
+      "description": "Small CNN that reads handwritten digits, with augmentation experiments.",
+      "tags": ["CNN", "PyTorch", "MNIST"],
+      "metric": "val_acc 0.99",
+      "repo": "digit-vision"
+    },
+    {
+      "name": "rag-notes",
+      "description": "Question answering over lecture notes with retrieval and a small language model.",
+      "tags": ["RAG", "Embeddings", "FastAPI"],
+      "metric": "recall@5 0.86",
+      "repo": "rag-notes"
+    },
+    {
+      "name": "sentiment-lstm",
+      "description": "Movie review sentiment with an LSTM, compared against a bag-of-words baseline.",
+      "tags": ["LSTM", "NLP", "scikit-learn"],
+      "metric": "val_acc 0.88",
+      "repo": "sentiment-lstm"
+    },
+    {
+      "name": "route-optimizer",
+      "description": "Pathfinding on dynamic maps, testing a learned heuristic against plain A*.",
+      "tags": ["Python", "A*", "Simulation"],
+      "repo": "route-optimizer"
+    }
+  ],
+
+  "training": [
+    { "label": "Transformers from scratch", "epoch": 7, "epochs": 10 },
+    { "label": "Probability refresher", "epoch": 4, "epochs": 12 },
+    { "label": "First Kaggle competition", "epoch": 2, "epochs": 8 }
+  ],
+
+  "links": [
+    { "label": "github",   "text": "github.com/QuantumRusk",          "url": "https://github.com/QuantumRusk" },
+    { "label": "linkedin", "text": "linkedin.com/in/your-handle",     "url": "https://www.linkedin.com/in/your-handle" },
+    { "label": "website",  "text": "your-portfolio.dev",              "url": "https://your-portfolio.dev" },
+    { "label": "mail",     "text": "you@example.com",                 "url": "mailto:you@example.com" }
+  ]
+}
