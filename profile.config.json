@@ -1,14 +1,14 @@
 {
   "_note": "PLACEHOLDER content. Everything here is sample text: replace it with your own. Numbers like repos, stars, languages, commits and contributions come from GitHub automatically.",
   "github": "QuantumRusk",
-  "name": "Alex Rivera",
+  "name": "Anumeh Patil",
   "taglines": [
     "machine learning student",
     "teaching small models to see",
     "currently reading attention papers"
   ],
   "education": "B.E. Information Science",
-  "location": "Earth",
+  "location": "Bengaluru, India",
   "status": "fine-tuning",
 
   "skills": [
@@ -67,8 +67,8 @@
 
   "links": [
     { "label": "github",   "text": "github.com/QuantumRusk",          "url": "https://github.com/QuantumRusk" },
-    { "label": "linkedin", "text": "linkedin.com/in/your-handle",     "url": "https://www.linkedin.com/in/your-handle" },
+    { "label": "linkedin", "text": "linkedin.com/in/anumeh-patil-867b39280/", "url": "https://www.linkedin.com/in/anumeh-patil-867b39280/" },
     { "label": "website",  "text": "your-portfolio.dev",              "url": "https://your-portfolio.dev" },
-    { "label": "mail",     "text": "you@example.com",                 "url": "mailto:you@example.com" }
+    { "label": "mail",     "text": "you@example.com",                 "url": "mailto:lanai.hurdle0s@icloud.com" }
   ]
 }
