@@ -1,92 +1,96 @@
 {
-  "live": false,
+  "live": true,
   "followers": 16,
   "repositories": 11,
   "stars": 2,
   "languages": [
     {
-      "name": "Python",
-      "pct": 54
-    },
-    {
       "name": "TypeScript",
-      "pct": 24
+      "pct": 51
     },
     {
-      "name": "Jupyter Notebook",
-      "pct": 11
+      "name": "JavaScript",
+      "pct": 33
     },
     {
-      "name": "C++",
-      "pct": 7
+      "name": "Python",
+      "pct": 8
     },
     {
       "name": "HTML",
-      "pct": 4
+      "pct": 5
+    },
+    {
+      "name": "CSS",
+      "pct": 3
+    },
+    {
+      "name": "Dockerfile",
+      "pct": 0
     }
   ],
-  "lastPush": "2026-12-05T11:16:20.722Z",
-  "contributionsLastYear": 428,
+  "lastPush": "2026-12-05T15:41:43Z",
+  "contributionsLastYear": 264,
   "recentCommits": [
     {
-      "repo": "tiny-gpt",
-      "msg": "add layer norm before attention",
-      "date": "2026-12-05T11:16:20.722Z",
-      "ago": "3h"
+      "date": "2026-12-05T15:41:43Z",
+      "repo": "QuantumRusk",
+      "msg": "The error resolved change",
+      "ago": "1m"
     },
     {
-      "repo": "tiny-gpt",
-      "msg": "fix causal mask off-by-one",
-      "date": "2026-12-05T05:16:20.722Z",
-      "ago": "9h"
+      "date": "2026-12-05T14:32:47Z",
+      "repo": "QuantumRusk",
+      "msg": "Add workflow to refresh profile cards",
+      "ago": "1h"
     },
     {
-      "repo": "digit-vision",
-      "msg": "log val accuracy each epoch",
-      "date": "2026-12-04T08:16:20.722Z",
-      "ago": "1d"
+      "date": "2026-12-05T14:25:07Z",
+      "repo": "QuantumRusk",
+      "msg": "Add files via upload",
+      "ago": "1h"
     },
     {
-      "repo": "rag-notes",
-      "msg": "chunk by heading, not by length",
-      "date": "2026-12-03T10:16:20.722Z",
-      "ago": "2d"
-    },
-    {
-      "repo": "rag-notes",
-      "msg": "cache embeddings on disk",
-      "date": "2026-12-02T09:16:20.722Z",
-      "ago": "3d"
-    },
-    {
-      "repo": "sentiment-lstm",
-      "msg": "swap GloVe for fastText vectors",
-      "date": "2026-11-30T14:16:20.722Z",
+      "date": "2026-11-30T07:26:26Z",
+      "repo": "MaalCheck",
+      "msg": "Final push",
       "ago": "5d"
     },
     {
-      "repo": "digit-vision",
-      "msg": "augment with random affine",
-      "date": "2026-11-28T02:16:20.722Z",
-      "ago": "8d"
+      "date": "2026-11-30T06:26:02Z",
+      "repo": "MaalCheck",
+      "msg": "logo push",
+      "ago": "5d"
     },
     {
-      "repo": "sentiment-lstm",
-      "msg": "early stopping on val loss",
-      "date": "2026-11-25T14:16:20.722Z",
-      "ago": "10d"
+      "date": "2026-11-29T16:49:12Z",
+      "repo": "MaalCheck",
+      "msg": "Add MIT License to the project",
+      "ago": "6d"
     },
     {
-      "repo": "tiny-gpt",
-      "msg": "seed everything for repeat runs",
-      "date": "2026-11-23T02:16:20.722Z",
-      "ago": "13d"
+      "date": "2026-11-29T16:48:32Z",
+      "repo": "MaalCheck",
+      "msg": "readme psuh2",
+      "ago": "6d"
     },
     {
-      "repo": "route-optimizer",
-      "msg": "A* with learned heuristic",
-      "date": "2026-11-18T22:16:20.722Z",
-      "ago": "2w"
+      "date": "2026-09-15T14:21:09Z",
+      "repo": "Pneumonia-detector",
+      "msg": "Update README.md",
+      "ago": "3mo"
+    },
+    {
+      "date": "2026-09-15T14:20:57Z",
+      "repo": "Pneumonia-detector",
+      "msg": "Fix formatting of Video-Demo link in README",
+      "ago": "3mo"
+    },
+    {
+      "date": "2026-09-15T14:20:27Z",
+      "repo": "Pneumonia-detector",
+      "msg": "Add video demo link to README",
+      "ago": "3mo"
     }
   ]
 }
