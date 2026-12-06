@@ -38,6 +38,6 @@
 <text class="mono" x="500" y="178" font-size="16" fill="#E8EAF6" clip-path="url(#tc2)">Currently ML-Maxxing....</text>
 <g class="blink"><rect x="730" y="163" width="8" height="18" fill="#FFB454"><animate attributeName="x" values="500;500;730;730" keyTimes="0;0.6667;0.7394;1" dur="16.5s" repeatCount="indefinite"/></rect></g></g>
 <circle class="live" cx="505" cy="214" r="4" fill="#FFB454"/>
-<text class="mono" x="518" y="218" font-size="12" fill="#8F97C9">last push 7h ago</text>
+<text class="mono" x="518" y="218" font-size="12" fill="#8F97C9">last push 6h ago</text>
 <text class="mono" x="500" y="242" font-size="12" fill="#6B74A8">11 repositories, 2 stars, 16 followers</text>
 </svg>
