@@ -42,7 +42,7 @@
   "links": [
     { "label": "github",   "text": "github.com/QuantumRusk",          "url": "https://github.com/QuantumRusk" },
     { "label": "linkedin", "text": "linkedin.com/in/anumeh-patil-867b39280/", "url": "https://www.linkedin.com/in/anumeh-patil-867b39280/" },
-    { "label": "website",  "text": "quantumrusk.github.io",              "url": "https://quantumrusk.github.io/" },
+    { "label": "website",  "text": "anumeh-patil.vercel.app/",              "url": "https://anumeh-patil.vercel.app/" },
     { "label": "mail",     "text": "Click the mail icon",              "url": "mailto:lanai.hurdle0s@icloud.com" }
   ]
 }
