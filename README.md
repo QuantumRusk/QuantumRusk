@@ -6,7 +6,7 @@
 
 Frontend & ML engineer. The skyline above is built from my work: one building a week, taller when I ship more, and a window lights up for every commit.
 
-[GitHub](https://github.com/QuantumRusk) · [Website](https://your-website-here.com) · [LinkedIn](https://linkedin.com/in/your-handle)
+[GitHub](https://github.com/QuantumRusk) · [Website](https://your-website-here.com)
 
 ---
 

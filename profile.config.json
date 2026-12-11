@@ -3,16 +3,5 @@
   "name": "Anumeh Patil",
   "bio": "Frontend & ML engineer. The skyline above is built from my work: one building a week, taller when I ship more, and a window lights up for every commit.",
   "city": "BENGALURU",
-  "weather": "22°C · CLEAR NIGHT",
-  "links": [
-    { "label": "GitHub", "url": "https://github.com/QuantumRusk" },
-    { "label": "Website", "url": "https://your-website-here.com" },
-    { "label": "LinkedIn", "url": "https://linkedin.com/in/your-handle" }
-  ],
-  "featuredRepos": [
-    "Pneumonia-detector",
-    "vibewrite",
-    "TatkalEase",
-    "monsoon-ml"
-  ]
+  "weather": "22°C · CLEAR NIGHT"
 }
