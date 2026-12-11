@@ -240,8 +240,7 @@ function buildHeroSvg(data, cfg) {
     for (let w = 0; w < 4; w++) cars += `<rect x="${cx + 5 + w * 9}" y="329" width="5" height="3.5" rx="0.5" fill="#fff1c9" opacity="0.88"/>`;
   }
 
-  const timeStr = now.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", timeZone: "Asia/Kolkata" }).toUpperCase();
-  const topCaption = `${escapeXml(cfg.city)} · ${escapeXml(phaseWeather)} · ${escapeXml(timeStr)}`;
+  const topCaption = `${escapeXml(cfg.city)} · ${escapeXml(phaseWeather)}`;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420">
   <defs>
