@@ -10,11 +10,11 @@ ML Student. The skyline above is built from my work: one building a week, taller
 
 ---
 
-| | Project | Description | Language | Stars |
-| :--- | :--- | :--- | :--- | :---: |
-| `01` | **[Pneumonia-detector](https://github.com/QuantumRusk/Pneumonia-detector)** | AI-based pneumonia detector trained on a Kaggle chest X-ray dataset. | TypeScript | ★ 12 |
-| `02` | **[TatkalEase](https://github.com/QuantumRusk/TatkalEase)** | Build what moves India: faster Tatkal booking. | TypeScript | ★ 5 |
-| `03` | **[vibewrite](https://github.com/QuantumRusk/vibewrite)** | AI-powered studio that rewrites your text in any tone. | TypeScript | ★ 8 |
+| | Project | Description | Language | 
+| :--- | :--- | :--- | :--- |
+| `01` | **[Pneumonia-detector](https://github.com/QuantumRusk/Pneumonia-detector)** | AI-based pneumonia detector trained on a Kaggle chest X-ray dataset. | TypeScript & Python |
+| `02` | **[TatkalEase](https://github.com/QuantumRusk/TatkalEase)** | Build what moves India: faster Tatkal booking. | TypeScript | 
+| `03` | **[vibewrite](https://github.com/QuantumRusk/vibewrite)** | AI-powered studio that rewrites your text in any tone. | TypeScript |
 
 
 
