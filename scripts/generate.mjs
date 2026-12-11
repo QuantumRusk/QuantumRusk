@@ -100,23 +100,72 @@ function buildHeroSvg(data, cfg) {
   const weekTotals = weeks.map((w) => w.contributionDays.reduce((s, d) => s + d.contributionCount, 0));
   const maxWeek = Math.max(12, ...weekTotals);
 
+  // Get current Bengaluru hour (0-23)
+  const now = new Date();
+  const istHour = Number(
+    now.toLocaleString("en-US", { hour: "numeric", hour12: false, timeZone: "Asia/Kolkata" })
+  ) % 24;
+
+  const phase = istHour >= 6 && istHour < 16 ? "morning" : istHour >= 16 && istHour < 19 ? "evening" : "night";
+
+  // Sky & weather per phase
+  const skyStops =
+    phase === "morning"
+      ? `<stop offset="0%" stop-color="#1d4278"/><stop offset="55%" stop-color="#477ab5"/><stop offset="100%" stop-color="#8ec0eb"/>`
+      : phase === "evening"
+      ? `<stop offset="0%" stop-color="#1c1838"/><stop offset="38%" stop-color="#6b2d4c"/><stop offset="68%" stop-color="#c94b32"/><stop offset="88%" stop-color="#f28f3b"/><stop offset="100%" stop-color="#ffd166"/>`
+      : `<stop offset="0%" stop-color="#0b1020"/><stop offset="66%" stop-color="#1a2140"/><stop offset="86%" stop-color="#3a2c4a"/><stop offset="100%" stop-color="#1a2140"/>`;
+
+  const phaseWeather =
+    phase === "morning" ? "26°C · CLEAR MORNING" : phase === "evening" ? "24°C · SUNSET" : cfg.weather;
+
+  const farColor = phase === "morning" ? "#2c4670" : phase === "evening" ? "#2b1d36" : "#1b2236";
+  const midColor = phase === "morning" ? "#23395e" : phase === "evening" ? "#241830" : "#222a42";
+  const nearColor = phase === "morning" ? "#172540" : phase === "evening" ? "#171124" : "#141a2b";
+  const unlitColor = phase === "morning" ? "#2a3e66" : phase === "evening" ? "#251c38" : "#1f2638";
+
+  // Stars (night full, evening faint at top, morning none)
   let stars = "";
-  for (let i = 0; i < 36; i++) {
-    const sx = Math.round(rng() * 860 + 10);
-    const sy = Math.round(rng() * 145 + 14);
-    const sr = rng() > 0.8 ? 1.2 : 0.8;
-    const op = Math.max(0.08, (0.18 + rng() * 0.42) * (1 - sy / 210)).toFixed(2);
-    stars += `<circle cx="${sx}" cy="${sy}" r="${sr}" fill="#e6edf3" opacity="${op}"/>`;
+  if (phase !== "morning") {
+    const starScale = phase === "evening" ? 0.35 : 1;
+    for (let i = 0; i < 36; i++) {
+      const sx = Math.round(rng() * 860 + 10);
+      const sy = Math.round(rng() * (phase === "evening" ? 80 : 145) + 14);
+      const sr = rng() > 0.8 ? 1.2 : 0.8;
+      const op = (Math.max(0.08, (0.18 + rng() * 0.42) * (1 - sy / 210)) * starScale).toFixed(2);
+      stars += `<circle cx="${sx}" cy="${sy}" r="${sr}" fill="#e6edf3" opacity="${op}"/>`;
+    }
+  } else {
+    for (let i = 0; i < 36; i++) { rng(); rng(); rng(); } // keep RNG sequence identical
   }
+
+  // Celestial body: Sun in morning (top-right), Setting sun in evening (behind buildings), Moon at night
+  const celestial =
+    phase === "morning"
+      ? `<g transform="translate(808,52)">
+           <circle r="34" fill="#ffe89c" opacity="0.22"/>
+           <circle r="20" fill="#ffd166" opacity="0.45"/>
+           <circle r="14" fill="#fff3b0"/>
+         </g>`
+      : phase === "evening"
+      ? `<g transform="translate(620,248)">
+           <circle r="68" fill="#ff9f43" opacity="0.22"/>
+           <circle r="44" fill="#ff6b35" opacity="0.35"/>
+           <circle r="28" fill="#ffd166"/>
+         </g>`
+      : `<g transform="translate(812,48)">
+           <circle r="14" fill="#fff1c9" opacity="0.9"/>
+           <circle cx="6" cy="-3" r="13" fill="#0e1427"/>
+         </g>`;
 
   let far = "", mid = "";
   for (let x = -10; x < 895; x += 28) {
     const w = 20 + Math.round(rng() * 18), h = 75 + Math.round(rng() * 145);
-    far += `<rect x="${x}" y="${groundY - h}" width="${w}" height="${h}" fill="#1b2236"/>`;
+    far += `<rect x="${x}" y="${groundY - h}" width="${w}" height="${h}" fill="${farColor}"/>`;
   }
   for (let x = -6; x < 895; x += 24) {
     const w = 16 + Math.round(rng() * 16), h = 50 + Math.round(rng() * 115);
-    mid += `<rect x="${x}" y="${groundY - h}" width="${w}" height="${h}" fill="#222a42"/>`;
+    mid += `<rect x="${x}" y="${groundY - h}" width="${w}" height="${h}" fill="${midColor}"/>`;
   }
 
   const padX = 16, slotW = (880 - padX * 2) / Math.max(1, weeks.length);
@@ -129,7 +178,7 @@ function buildHeroSvg(data, cfg) {
     const bh = commits === 0 ? 20 + Math.round(rng() * 6) : Math.round(34 + (commits / maxWeek) * 176);
     const by = groundY - bh;
 
-    main += `<rect x="${bx.toFixed(1)}" y="${by}" width="${bw.toFixed(1)}" height="${bh}" fill="#141a2b" stroke="#1d253b" stroke-width="0.6"/>`;
+    main += `<rect x="${bx.toFixed(1)}" y="${by}" width="${bw.toFixed(1)}" height="${bh}" fill="${nearColor}" stroke="${unlitColor}" stroke-width="0.6"/>`;
 
     const rRoll = rng();
     if (bh > 60 && rRoll > 0.68) {
@@ -138,7 +187,7 @@ function buildHeroSvg(data, cfg) {
       main += `<circle cx="${ax}" cy="${by - 12}" r="1.4" fill="#ff5f56" class="blink"/>`;
     } else if (bh > 45 && rRoll < 0.22) {
       const tx = bx + bw * 0.25;
-      main += `<rect x="${tx.toFixed(1)}" y="${by - 6}" width="5" height="4" fill="#1b2338"/>`;
+      main += `<rect x="${tx.toFixed(1)}" y="${by - 6}" width="5" height="4" fill="${midColor}"/>`;
     }
 
     const winW = 3, winH = 4, gap = 2;
@@ -158,11 +207,13 @@ function buildHeroSvg(data, cfg) {
         const wx = (startX + c * (winW + gap)).toFixed(1);
         const wy = (by + 5 + r * (winH + gap)).toFixed(1);
         const isLit = litSet.has(r * cols + c);
-        let fill = "#1f2638", cls = "", style = "";
+        let fill = unlitColor, cls = "", style = "";
         if (isLit) {
           const cr = rng();
-          fill = cr > 0.88 ? "#7fd4ff" : cr > 0.65 ? "#fff1c9" : "#ffcf70";
-          if (rng() > 0.82) {
+          fill = phase === "morning"
+            ? (cr > 0.7 ? "#a8d8ff" : "#5c85b8")
+            : (cr > 0.88 ? "#7fd4ff" : cr > 0.65 ? "#fff1c9" : "#ffcf70");
+          if (rng() > 0.82 && phase !== "morning") {
             cls = ` class="win-flicker"`;
             style = ` style="animation-delay:${(rng() * 9).toFixed(2)}s"`;
           }
@@ -174,23 +225,27 @@ function buildHeroSvg(data, cfg) {
   });
 
   const lamps = [75, 205, 345, 485, 625, 765]
-    .map((lx) => `<polygon points="${lx},${groundY - 12} ${lx - 14},${groundY + 18} ${lx + 14},${groundY + 18}" fill="url(#lampCone)"/><line x1="${lx}" y1="${groundY}" x2="${lx}" y2="${groundY - 13}" stroke="#2d3753" stroke-width="1.2"/><circle cx="${lx}" cy="${groundY - 13}" r="1.6" fill="#ffcf70"/>`)
+    .map((lx) =>
+      phase === "morning"
+        ? `<line x1="${lx}" y1="${groundY}" x2="${lx}" y2="${groundY - 13}" stroke="#2d3753" stroke-width="1.2"/><circle cx="${lx}" cy="${groundY - 13}" r="1.6" fill="#9aa4b0"/>`
+        : `<polygon points="${lx},${groundY - 12} ${lx - 14},${groundY + 18} ${lx + 14},${groundY + 18}" fill="url(#lampCone)"/><line x1="${lx}" y1="${groundY}" x2="${lx}" y2="${groundY - 13}" stroke="#2d3753" stroke-width="1.2"/><circle cx="${lx}" cy="${groundY - 13}" r="1.6" fill="#ffcf70"/>`
+    )
     .join("");
 
   let pillars = "", cars = "";
-  for (let px = 40; px < 880; px += 95) pillars += `<rect x="${px}" y="339" width="4" height="${groundY - 339}" fill="#141a2b"/>`;
+  for (let px = 40; px < 880; px += 95) pillars += `<rect x="${px}" y="339" width="4" height="${groundY - 339}" fill="${nearColor}"/>`;
   for (let c = 0; c < 4; c++) {
     const cx = c * 46;
     cars += `<rect x="${cx}" y="326" width="42" height="9" rx="2" fill="#28324e"/>`;
     for (let w = 0; w < 4; w++) cars += `<rect x="${cx + 5 + w * 9}" y="329" width="5" height="3.5" rx="0.5" fill="#fff1c9" opacity="0.88"/>`;
   }
 
-  const timeStr = new Date().toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", timeZone: "Asia/Kolkata" }).toUpperCase();
-  const topCaption = `${escapeXml(cfg.city)} · ${escapeXml(cfg.weather)} · ${escapeXml(timeStr)}`;
+  const timeStr = now.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", timeZone: "Asia/Kolkata" }).toUpperCase();
+  const topCaption = `${escapeXml(cfg.city)} · ${escapeXml(phaseWeather)} · ${escapeXml(timeStr)}`;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420">
   <defs>
-    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0b1020"/><stop offset="66%" stop-color="#1a2140"/><stop offset="86%" stop-color="#3a2c4a"/><stop offset="100%" stop-color="#1a2140"/></linearGradient>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">${skyStops}</linearGradient>
     <linearGradient id="lampCone" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffcf70" stop-opacity="0.35"/><stop offset="100%" stop-color="#ffcf70" stop-opacity="0"/></linearGradient>
     <filter id="roadBlur" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="1.6"/></filter>
     <clipPath id="roadReflectClip"><rect x="0" y="366" width="880" height="34"/></clipPath>
@@ -218,7 +273,7 @@ function buildHeroSvg(data, cfg) {
   ]]></style>
   <g clip-path="url(#cardClip)">
     <rect width="880" height="420" fill="url(#skyGrad)"/>${stars}
-    <g transform="translate(812,48)"><circle r="14" fill="#fff1c9" opacity="0.9"/><circle cx="6" cy="-3" r="13" fill="#0e1427"/></g>
+    ${celestial}
     <g class="plane"><line x1="-8" y1="0" x2="4" y2="0" stroke="#9aa4b0" stroke-width="1.2" opacity="0.65"/><circle cx="4" cy="0" r="1.8" fill="#ff5f56" class="blink"/></g>
     <g class="layer-far" opacity="0.75">${far}</g>
     <g class="layer-mid" opacity="0.82">${mid}</g>
@@ -231,7 +286,7 @@ function buildHeroSvg(data, cfg) {
     ${lamps}
     <g class="car1"><ellipse cx="16" cy="${groundY + 11}" rx="12" ry="3" fill="#fff1c9" opacity="0.2"/><circle cx="8" cy="${groundY + 11}" r="1.5" fill="#fff1c9"/><circle cx="12" cy="${groundY + 11}" r="1.5" fill="#fff1c9"/></g>
     <g class="car2"><circle cx="0" cy="${groundY + 17}" r="1.5" fill="#ff5f56"/><circle cx="5" cy="${groundY + 17}" r="1.5" fill="#ff5f56"/></g>
-    <text x="20" y="26" fill="#e6edf3" opacity="0.75" font-size="10.5" letter-spacing="1.6" class="mono">${topCaption}</text>
+    <text x="20" y="26" fill="#e6edf3" opacity="0.82" font-size="10.5" letter-spacing="1.6" class="mono">${topCaption}</text>
     <text x="20" y="406" fill="#9aa4b0" opacity="0.82" font-size="10.5" class="mono">city.lights</text>
     <text x="860" y="406" text-anchor="end" fill="#9aa4b0" opacity="0.82" font-size="10.5" class="mono">each building is a week · each window a commit · ${data.totalCommits} this year</text>
   </g>
