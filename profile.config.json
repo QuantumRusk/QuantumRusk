@@ -1,48 +1,18 @@
 {
-  "_note": "PLACEHOLDER content. Everything here is sample text: replace it with your own. Numbers like repos, stars, languages, commits and contributions come from GitHub automatically.",
-  "github": "QuantumRusk",
+  "username": "QuantumRusk",
   "name": "Anumeh Patil",
-  "taglines": [
-    "Machine Learning student",
-    "Teaching small models to see",
-    "Currently ML-Maxxing...."
-  ],
-  "education": "B.E. Information Science",
-  "location": "Bengaluru, India",
-  "status": "fine-tuning",
-
-  "skills": [
-    { "name": "Python",       "group": "data", "level": 5 },
-    { "name": "NumPy",        "group": "data", "level": 4 },
-    { "name": "Pandas",       "group": "data", "level": 4 },
-    { "name": "PyTorch",      "group": "ml",   "level": 4 },
-    { "name": "scikit-learn", "group": "ml",   "level": 4 },
-    { "name": "FastAPI",      "group": "ship", "level": 3 },
-    { "name": "Docker",       "group": "ship", "level": 2 },
-    { "name": "Git",          "group": "ship", "level": 4 }
-  ],
-
-  "projects": [
-    {
-  "name": "Pneumonia - detector",
-  "description": "It is AI-based Pneumonia detector. Model has been trained on available kaggle chest-xray data set.",
-  "tags": ["PyTorch", "ResNet50", "Grad-CAM"],
-  "repo": "Pneumonia-detector",
-  "pipeline": ["Chest X-ray", "ResNet50", "Grad-CAM", "PDF report"]
-}
-    
-  ],
-
-  "training": [
-    { "label": "Transformers from scratch", "epoch": 7, "epochs": 10 },
-    { "label": "Probability refresher", "epoch": 4, "epochs": 12 },
-    { "label": "First Kaggle competition", "epoch": 2, "epochs": 8 }
-  ],
-
+  "bio": "Frontend & ML engineer. The skyline above is built from my work: one building a week, taller when I ship more, and a window lights up for every commit.",
+  "city": "BENGALURU",
+  "weather": "22°C · CLEAR NIGHT",
   "links": [
-    { "label": "github",   "text": "github.com/QuantumRusk",          "url": "https://github.com/QuantumRusk" },
-    { "label": "linkedin", "text": "linkedin.com/in/anumeh-patil-867b39280/", "url": "https://www.linkedin.com/in/anumeh-patil-867b39280/" },
-    { "label": "website",  "text": "anumeh-patil.vercel.app/",              "url": "https://anumeh-patil.vercel.app/" },
-    { "label": "mail",     "text": "Click the mail icon",              "url": "mailto:lanai.hurdle0s@icloud.com" }
+    { "label": "GitHub", "url": "https://github.com/QuantumRusk" },
+    { "label": "Website", "url": "https://your-website-here.com" },
+    { "label": "LinkedIn", "url": "https://linkedin.com/in/your-handle" }
+  ],
+  "featuredRepos": [
+    "Pneumonia-detector",
+    "vibewrite",
+    "TatkalEase",
+    "monsoon-ml"
   ]
 }

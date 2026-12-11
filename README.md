@@ -1,44 +1,28 @@
-<!-- Parts of this file are generated. Edit profile.config.json and leave the START/END blocks alone. -->
-<!-- HERO:START -->
-<img src="assets/hero.svg?v=202612090926" width="100%" alt="Anumeh Patil: Machine Learning student, Teaching small models to see, Currently ML-Maxxing....">
-<!-- HERO:END -->
+<div align="center">
+  <img src="./assets/city-lights-hero.svg" alt="City Lights Skyline" width="880" />
+</div>
 
-## model card
+### Anumeh Patil
 
-<img src="assets/model-card.svg?v=202612090926" width="100%" alt="Model card written as a Python dictionary: name, languages, education, repository count, stars, followers, location and status, next to a bar chart of top languages">
+Frontend & ML engineer. The skyline above is built from my work: one building a week, taller when I ship more, and a window lights up for every commit.
 
-## toolkit
+[GitHub](https://github.com/QuantumRusk) · [Website](https://your-website-here.com) · [LinkedIn](https://linkedin.com/in/your-handle)
 
-<img src="assets/skills.svg?v=202612090926" width="100%" alt="Attention-style heat-map of my tools. A highlight steps down the rows, naming each tool and my comfort level with it">
+---
 
-## training runs
+| | Project | Description | Language | Stars |
+| :--- | :--- | :--- | :--- | :---: |
+| `01` | **[Pneumonia-detector](https://github.com/QuantumRusk/Pneumonia-detector)** | AI-based pneumonia detector trained on a Kaggle chest X-ray dataset. | TypeScript | ★ 12 |
+| `02` | **[vibewrite](https://github.com/QuantumRusk/vibewrite)** | AI-powered studio that rewrites your text in any tone. | TypeScript | ★ 8 |
+| `03` | **[TatkalEase](https://github.com/QuantumRusk/TatkalEase)** | Build what moves India: faster Tatkal booking. | TypeScript | ★ 5 |
+| `04` | **[monsoon-ml](https://github.com/QuantumRusk/monsoon-ml)** | Rainfall prediction with LSTMs on IMD data. | Python | ★ 3 |
 
-<!-- PROJECTS:START -->
-<div><a href="https://github.com/QuantumRusk/Pneumonia-detector"><img src="assets/project-1-pneumonia-detector.svg?v=202612090926" width="100%" alt="Pneumonia - detector: It is AI-based Pneumonia detector. Model has been trained on available kaggle chest-xray data set."></a></div>
-<!-- PROJECTS:END -->
+<div align="center">
+  <img src="./assets/floors-built.svg" alt="Floors Built" width="880" />
+  <br /><br />
+  <img src="./assets/power-grid.svg" alt="Power Grid" width="880" />
+</div>
 
-## currently training
-
-<img src="assets/training.svg?v=202612090926" width="100%" alt="Progress bars for what I am learning right now, beside a scrolling list of my latest commits">
-
-## loss landscape
-
-<img src="assets/landscape.svg?v=202612090926" width="100%" alt="My last year of GitHub contributions drawn as a landscape where busier weeks are deeper valleys, with a ball rolling across it">
-
-## contact
-
-<img src="assets/connect.svg?v=202612090926" width="100%" alt="Terminal output listing my contact links">
-
-<!-- LINKS:START -->
 <p align="center">
-  <a href="https://github.com/QuantumRusk">github</a>
-  &nbsp;|&nbsp;
-  <a href="https://www.linkedin.com/in/anumeh-patil-867b39280/">linkedin</a>
-  &nbsp;|&nbsp;
-  <a href="https://quantumrusk.github.io/">website</a>
-  &nbsp;|&nbsp;
-  <a href="mailto:lanai.hurdle0s@icloud.com">mail</a>
+  <sub>City Lights · a window lights up with every commit</sub>
 </p>
-<!-- LINKS:END -->
-
-<sub>The cards above are SVG files drawn by <code>scripts/generate.mjs</code> and refreshed by a GitHub Action every six hours from this profile’s public GitHub data.</sub>
